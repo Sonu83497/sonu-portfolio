@@ -183,7 +183,7 @@ export const PROJECTS: Project[] = [
     thumbnail: "/projects/smarthire-ai.png",
     category: "Web Development",
     description:
-      "A full-stack AI-powered Recruitment Management System built to streamline the hiring lifecycle with role-based authentication, job management, candidate applications, resume parsing, AI-powered candidate assessment, interview scheduling, analytics, and activity tracking.",
+      "A full-stack AI-powered Recruitment Management System built to streamline the hiring lifecycle with role-based authentication.",
     features: [
       "Role-based authentication for Admin, Recruiter, and Candidate",
       "Dedicated dashboards and workspaces for each user role",
@@ -206,10 +206,6 @@ export const PROJECTS: Project[] = [
       "TypeScript",
       "Tailwind CSS",
       "shadcn/ui",
-      "Framer Motion",
-      "Zustand",
-      "TanStack Query",
-      "Axios",
       "Python",
       "FastAPI",
       "SQLAlchemy",
